@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "调用百度千帆 DeepResearch Agent API 自动生成深度研究报告（输出 Markdown 与 HTML 两种格式），一键完成「创建会话 → 发起研究 → 自动跳过澄清 → 自动确认大纲 → 获取报告下载链接」完整流程。支持三种深度模式：lite（轻量版，速度快，默认）/ standard（标准…）"
+}
